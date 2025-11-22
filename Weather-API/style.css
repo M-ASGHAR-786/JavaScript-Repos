@@ -1,0 +1,104 @@
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+
+body{
+    background-image: url(Pics/thunderstorm-village.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    font-family: arial,sans-serif;
+    background-color: hsla(0, 0%, 0%, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+}
+.cityInput{
+    font-size: 2rem;
+    padding: 10px;
+    border-radius: 10px;
+    border:2px solid hsla(0, 0%, 0%, 0.2);
+    width: 300px;
+    text-align: center;
+}
+button[type="submit"]{
+    font-size: 1.5rem;
+    background-color: hsl(180, 86%, 39%);
+    color: aliceblue;
+    border: none;
+    margin: 0 5px;
+    border-radius: 10px;
+    padding: 17px;
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    background-color: hsla(180, 86%, 39%, 0.651);
+}
+.card{
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    margin: 25px 0px;
+    background: linear-gradient(hsla(240, 94%, 60%, 0.6), hsla(39, 100%, 50%, 0.6));
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
+.cityDisplay{
+    color: hsla(0, 0%, 0%, 0.7);
+    margin-bottom: 10px;
+
+}
+.tempDisplay,.cityName{
+    font-size: 3.5rem;
+    color: hsla(0, 0%, 0%, 0.7);
+    font-weight: bold;
+}
+p{
+    margin: 10px 0;
+}
+.humidityDisplay,.skyState{
+    font-style: italic;
+    font-weight: bolder;
+    text-transform: capitalize;
+
+
+}
+
+.weatherEmoji{
+    font-size: 5rem;
+}
+
+.errorDisplay{
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.7);
+}
+
+
+@keyframes scale {
+  0% { transform: scale(1); opacity: 0; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  .cityInput, .card {
+    width: 90%;
+  }
+
+  .tempDisplay {
+    font-size: 2.5rem;
+  }
+}
