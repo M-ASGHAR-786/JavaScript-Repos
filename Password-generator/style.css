@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(43, 42, 40);
+}
+h1{
+    color: white;
+}
+#container{
+    width: 400px;
+    height: 350px;   
+    border: 2px solid black;
+    text-align: center;
+    margin: auto;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    padding-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(87, 68, 190);
+}
+#arrow {
+  display: inline-block;
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+#container:hover #arrow {
+  transform: scaleY(2);
+}
+
+#container:hover{
+    animation-name: growglow;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#container:not(:hover){
+    animation-name: shrinkunglow;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#length{
+    width: 200px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+#generatePassword{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(200, 200, 200);
+}
+#password{
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(0, 255, 64);
+}
+#generatePassword:hover{
+    background-color: rgb(5, 152, 25);
+    color: white;
+}
+
+#result{
+    display: none;
+    margin-top: 20px;
+}
+@keyframes growglow{
+    0% {
+        transform: scale(1);
+        box-shadow: none;
+    }
+    100% {
+        transform: scale(1.1);
+        box-shadow: 5px 5px 20px rgb(47, 4, 218), -5px -5px 20px rgb(47, 4, 218);
+    }
+}
+@keyframes shrinkunglow{
+    0% {
+        transform: scale(1.1);
+        box-shadow: 5px 5px 20px rgb(47, 4, 218), -5px -5px 20px rgb(47, 4, 218);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: none;
+    }
+}

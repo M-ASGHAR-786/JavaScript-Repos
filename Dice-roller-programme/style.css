@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+#diceresult{
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 100px;
+}
+#diceimg{
+    margin-top: 50px;
+}
+h1 {
+    text-align: center;
+    font-style: italic;
+    color: blue;
+}
+#container {
+    text-align: center;
+    margin-top: 25px;
+    
+}
+#diceimg{
+    margin-top: 50px;
+    scale   : 2;
+    
+}
+button {
+    padding: 10px;
+    margin: 10px;
+    width: 100px;
+    animation-name: shrink-unglow;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    border-radius: 5px;
+    background-color: lightblue;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: deepskyblue;
+    color: white;
+    animation-name: growglow;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#numofdice {
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 16px;
+}
+#numofdice:hover{
+    border: black 1px solid;
+}
+@keyframes growglow{
+    0% {
+        transform: scale(1);
+        box-shadow: none;
+    }
+    100% {
+        transform: scale(1.1);
+        box-shadow: 5px 5px 20px rgb(47, 4, 218), -5px -5px 20px brown;
+    }
+}
+@keyframes shrink-unglow{
+    0% {
+        transform: scale(1.1);
+        box-shadow: 5px 5px 20px rgb(47, 4, 218), -5px -5px 20px brown;
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: none;
+    }
+}
