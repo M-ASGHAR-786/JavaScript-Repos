@@ -1,32 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rock-Paper-Scissors</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <h1>Rock-Paper-Scissors</h1>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <style>
+      body {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: lightcyan;
+      }
+      h1 {
+        font-size: 3rem;
+        font-style: italic;
+        text-decoration: overline;
+      }
+      .choices {
+        margin-bottom: 30px;
+      }
+      .choices button {
+        font-size: 3.5rem;
+        cursor: pointer;
+        margin: 0 20px;
+        border-radius: 50%;
+        background-color: hsl(180, 100%, 50%);
+        transition: background-color 0.5s ease;
+        transition: scale 0.5s ease;
+      }
+      .choices button:hover {
+        background-color: hsla(180, 100%, 50%, 0.2);
+        scale: 1.1;
+      }
 
-  <div class="choices">
-    <button onclick="playGame('scissors')">✌️</button>
-    <button onclick="playGame('paper')">✋</button>
-    <button onclick="playGame('rock')">👊</button>
-  </div>
+      #playerChoice,
+      #computerChoice {
+        font-size: 2rem;
+      }
+      #displayResult {
+        margin-top: 20px;
+        font-size: 2rem;
+      }
 
-  <div id="playerChoice">Player:</div>
-  <div id="computerChoice">Computer:</div>
-  <div id="displayResult"></div>
+      .greenText,
+      #playerScore {
+        color: green;
+      }
+      .redText,
+      #computerScore {
+        color: red;
+      }
+      .orangeText {
+        color: orange;
+      }
+      .displayScore {
+        font-size: 2rem;
+      }
+    </style>
+    <h1>Rock-Paper-Scissors</h1>
 
+    <div class="choices">
+      <button onclick="playGame('scissors')">✌️</button>
+      <button onclick="playGame('paper')">✋</button>
+      <button onclick="playGame('rock')">👊</button>
+    </div>
 
-  <h1>Score</h1>
-  <div class="displayScore">Player-Score:
-    <span id="playerScore">0</span>
-  </div>
-  <div class="displayScore">Computer-Score:
-    <span id="computerScore">0</span>
-  </div>
-  <script src="index.js"></script>
-</body>
+    <div id="playerChoice">Player:</div>
+    <div id="computerChoice">Computer:</div>
+    <div id="displayResult"></div>
+
+    <h1>Score</h1>
+    <div class="displayScore">
+      Player-Score:
+      <span id="playerScore">0</span>
+    </div>
+    <div class="displayScore">
+      Computer-Score:
+      <span id="computerScore">0</span>
+    </div>
+    <script src="index.js"></script>
+  </body>
 </html>
